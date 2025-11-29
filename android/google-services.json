@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "979884852734",
+    "project_id": "tailor-app-806b4",
+    "storage_bucket": "tailor-app-806b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979884852734:android:1cdf9a4a87993f9eab6caf",
+        "android_client_info": {
+          "package_name": "com.example.tailor_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "979884852734-qnlt9err0n1msna4isps80ok1trp4cbo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tailor_app",
+            "certificate_hash": "6971380a02392a8a0931a1dfb5a9e20a38aa6b6b"
+          }
+        },
+        {
+          "client_id": "979884852734-rk08o5adp8602bou2bqs7jf0khvsu2dm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI-uVAENxQbPOGKDAYxJDR3avxl3iqp94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "979884852734-rk08o5adp8602bou2bqs7jf0khvsu2dm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
